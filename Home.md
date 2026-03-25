@@ -14,7 +14,7 @@ Este projeto foi desenvolvido por estudantes do curso de Análise e Desenvolvime
 - Descrição dos Casos de Uso (Fluxos)  
 - Indicadores de Sucesso (KPIs)  
 
-👉 [Acessar página](https://github.com/carlosEmanuelSS/SGS-ASP/wiki/Casos-de-Uso-e-Arquitetura)
+👉 [Casos de Uso e Arquitetura](https://github.com/carlosEmanuelSS/SGS-ASP/wiki/Casos-de-Uso-e-Arquitetura)
 
 ---
 
@@ -22,7 +22,7 @@ Este projeto foi desenvolvido por estudantes do curso de Análise e Desenvolvime
 - Cenário Atual (AS-IS)  
 - Cenário Futuro (TO-BE)  
 
-👉 [Acessar página](https://github.com/carlosEmanuelSS/SGS-ASP/wiki/Jornada-do-Usu%C3%A1rio-%E2%80%90-Ana)
+👉 [Jornada de Usuário - Ana](https://github.com/carlosEmanuelSS/SGS-ASP/wiki/Jornada-do-Usu%C3%A1rio-%E2%80%90-Ana)
 
 ---
 
@@ -34,7 +34,7 @@ Este projeto foi desenvolvido por estudantes do curso de Análise e Desenvolvime
   - Carlos (Educador)  
 - Brainstorming ("How Might We?")  
 
-👉 [Acessar página](https://github.com/carlosEmanuelSS/SGS-ASP/wiki/Personas-e-Empatia)
+👉 [Personas e Empatia](https://github.com/carlosEmanuelSS/SGS-ASP/wiki/Personas-e-Empatia)
 
 ---
 
@@ -43,7 +43,7 @@ Este projeto foi desenvolvido por estudantes do curso de Análise e Desenvolvime
 - Requisitos Não Funcionais (RNF)  
 - Regras de Negócio (RN)  
 
-👉 [Acessar página](https://github.com/carlosEmanuelSS/SGS-ASP/wiki/Requisitos-e-Regras-de-Neg%C3%B3cio)
+👉 [Requisitos e Regras de Negócio](https://github.com/carlosEmanuelSS/SGS-ASP/wiki/Requisitos-e-Regras-de-Neg%C3%B3cio)
 
 ---
 
@@ -51,7 +51,7 @@ Este projeto foi desenvolvido por estudantes do curso de Análise e Desenvolvime
 - Mapeamento de Stakeholders  
 - Brainstorming ("How Might We?")  
 
-👉 [Acessar página](https://github.com/carlosEmanuelSS/SGS-ASP/wiki/Stakeholders-e-Brainstorming)
+👉 [Stakeholders e Brainstorming](https://github.com/carlosEmanuelSS/SGS-ASP/wiki/Stakeholders-e-Brainstorming)
 
 ---
 
@@ -61,7 +61,7 @@ Este projeto foi desenvolvido por estudantes do curso de Análise e Desenvolvime
 - Visão do Produto (TO-BE)  
 - Metodologia e Tech Stack  
 
-👉 [Acessar página](https://github.com/carlosEmanuelSS/SGS-ASP/wiki/Vis%C3%A3o-do-Produto)
+👉 [Visão do Produto](https://github.com/carlosEmanuelSS/SGS-ASP/wiki/Vis%C3%A3o-do-Produto)
 
 ---
 
